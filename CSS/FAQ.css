@@ -403,3 +403,14 @@ footer p {
         font-size: 10px;
     }
 }
+.faq-item.active {
+    background: #E305EC0D;
+}
+
+.faq-question:hover {
+    text-shadow: 0 0 12px #E305EC;
+}
+.contact {
+    position: relative;
+    overflow: hidden;
+}
