@@ -1,0 +1,405 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap');
+
+:root {
+    --pink: #E305EC;
+    --indigo: #2C2253;
+    --lavender: #635E78;
+    --grey: #42404D;
+    --blue: #0D3761;
+    --petrol: #0F273B;
+    --brown: #432626;
+    --white: #F5F1F7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--petrol);
+    color: var(--white);
+    font-family: 'Montserrat', sans-serif;
+}
+
+.navbar {
+    height: 85px;
+    padding: 0 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0A1C2A;
+    border-bottom: 1px solid #635E7840;
+}
+
+.logo {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--pink);
+}
+
+nav {
+    display: flex;
+    gap: 38px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #B8B3C5;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+nav a:hover, nav a.active {
+    color: var(--pink);
+}
+
+.hero {
+    min-height: 570px;
+    padding: 90px 9%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(90deg, #0F273B 10%, #0F273BEE 45%, #0F273B55),
+    url('https://cdn.spaziogames.it/storage/wp/new-images/2021/11/arcane-league-of-legends-39386.jpg?aspect_ratio=16%3A9&width=1260') center/cover;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+}
+
+.eyebrow {
+    color: var(--pink);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(55px, 8vw, 100px);
+    line-height: .95;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.hero h1 span, .intro h2 span {
+    color: var(--pink);
+}
+
+.hero-content > p:not(.eyebrow) {
+    color: #C4C0CE;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 16px 25px;
+    background: var(--pink);
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.hero-button:hover {
+    background: white;
+    color: var(--indigo);
+    transform: translateY(-3px);
+}
+
+main {
+    padding: 80px 9%;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.intro h2, .contact h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(36px, 5vw, 55px);
+    margin-bottom: 15px;
+}
+
+.intro > p:last-child, .contact > p:not(.eyebrow) {
+    color: #A9A5B6;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.faq-layout {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 65px;
+    align-items: start;
+}
+
+.faq-image {
+    height: 590px;
+    position: sticky;
+    top: 30px;
+    overflow: hidden;
+    border: 1px solid var(--lavender);
+}
+
+.faq-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s;
+}
+
+.faq-image:hover img {
+    transform: scale(1.05);
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 35px 25px;
+    background: linear-gradient(transparent, #090F1A);
+}
+
+.image-caption span {
+    color: var(--pink);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.image-caption h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 42px;
+    margin-top: 12px;
+}
+
+.faq-category {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--lavender);
+    margin-bottom: 15px;
+}
+
+.number {
+    color: var(--pink);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.faq-category h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.faq-item {
+    border-bottom: 1px solid #635E7855;
+}
+
+.faq-question {
+    width: 100%;
+    border: none;
+    background: transparent;
+    color: white;
+    padding: 23px 5px;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.faq-question:hover {
+    color: var(--pink);
+}
+
+.faq-question span {
+    font-size: 22px;
+    color: var(--pink);
+    transition: transform .3s;
+}
+
+.faq-item.active .faq-question span {
+    transform: rotate(45deg);
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .35s ease;
+}
+
+.faq-answer p {
+    color: #B8B3C5;
+    font-size: 13px;
+    line-height: 1.9;
+    padding: 0 20px 22px 5px;
+}
+
+.second-category {
+    margin-top: 45px;
+}
+
+.contact {
+    margin-top: 110px;
+    padding: 65px;
+    text-align: center;
+    background: linear-gradient(135deg, var(--indigo), var(--petrol));
+    border: 1px solid #635E7855;
+}
+
+.contact h2 {
+    font-size: 48px;
+}
+
+#question-form {
+    max-width: 650px;
+    margin: 35px auto 0;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 17px;
+    margin-bottom: 15px;
+    background: #0F273B;
+    border: 1px solid var(--lavender);
+    color: white;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--pink);
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+#question-form button {
+    background: var(--pink);
+    color: white;
+    border: none;
+    padding: 17px 35px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#question-form button:hover {
+    background: white;
+    color: var(--indigo);
+}
+
+#form-message {
+    margin-top: 20px;
+    color: var(--pink);
+    font-size: 13px;
+}
+
+footer {
+    padding: 40px 9%;
+    text-align: center;
+    background: #091A27;
+    border-top: 1px solid #635E7840;
+}
+
+footer .logo {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #858195;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 8px;
+}
+
+@media (max-width: 800px) {
+    .navbar {
+        padding: 20px 5%;
+        height: auto;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 22px;
+    }
+
+    .hero {
+        padding: 90px 7%;
+        min-height: 480px;
+    }
+
+    main {
+        padding: 65px 6%;
+    }
+
+    .faq-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .faq-image {
+        position: relative;
+        height: 350px;
+    }
+
+    .contact {
+        padding: 40px 20px;
+        margin-top: 70px;
+    }
+}
+
+@media (max-width: 500px) {
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+}
